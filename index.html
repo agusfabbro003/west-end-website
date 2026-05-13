@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="West End - Academia de inglés en Buenos Aires. Aprendé inglés de forma divertida y efectiva con profesores apasionados." />
+<title>West End — Aprendé inglés de verdad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: '#0F172A',
+          sky: '#38BDF8',
+          softyellow: '#FDE68A'
+        },
+        fontFamily: {
+          sans: ['Inter', 'sans-serif'],
+          display: ['Playfair Display', 'serif']
+        }
+      }
+    }
+  }
+</script>
+</head>
+<body class="font-sans bg-white text-navy antialiased">
+
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between">
+    <a href="#hero" class="flex items-center gap-2 text-white font-bold text-xl tracking-tight nav-logo">
+      <span class="w-9 h-9 rounded-lg bg-sky flex items-center justify-center text-navy font-black">W</span>
+      <span>West End</span>
+    </a>
+    <ul class="hidden lg:flex items-center gap-10 text-sm font-medium text-white/90 nav-links">
+      <li><a href="#about" class="hover:text-sky transition">Nosotros</a></li>
+      <li><a href="#benefits" class="hover:text-sky transition">Beneficios</a></li>
+      <li><a href="#testimonials" class="hover:text-sky transition">Testimonios</a></li>
+      <li><a href="#gallery" class="hover:text-sky transition">Galería</a></li>
+      <li><a href="#contact" class="hover:text-sky transition">Contacto</a></li>
+    </ul>
+    <a href="#contact" class="hidden lg:inline-flex items-center gap-2 px-5 py-2.5 bg-sky text-navy rounded-full font-semibold text-sm hover:bg-white hover:scale-105 transition-all duration-300 shadow-lg">
+      Quiero info
+      <i data-lucide="arrow-right" class="w-4 h-4"></i>
+    </a>
+    <button id="menuBtn" class="lg:hidden text-white p-2">
+      <i data-lucide="menu" class="w-6 h-6"></i>
+    </button>
+  </div>
+  <div id="mobileMenu" class="lg:hidden hidden bg-navy/95 backdrop-blur-lg border-t border-white/10">
+    <ul class="flex flex-col gap-1 p-6 text-white">
+      <li><a href="#about" class="block py-2">Nosotros</a></li>
+      <li><a href="#benefits" class="block py-2">Beneficios</a></li>
+      <li><a href="#testimonials" class="block py-2">Testimonios</a></li>
+      <li><a href="#gallery" class="block py-2">Galería</a></li>
+      <li><a href="#contact" class="block py-2">Contacto</a></li>
+      <li><a href="#contact" class="mt-3 inline-flex items-center justify-center gap-2 px-5 py-3 bg-sky text-navy rounded-full font-semibold">Quiero info</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section id="hero" class="relative min-h-screen flex items-center overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <img src="assets/58631780265765a5_hero_image_english_academy_website_index_0.jpeg" alt="Estudiantes felices aprendiendo inglés" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-r from-navy/95 via-navy/80 to-navy/40"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-navy/60 via-transparent to-transparent"></div>
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-10 py-32 w-full">
+    <div class="max-w-3xl">
+      <div data-aos="fade-up" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-sm mb-8">
+        <span class="w-2 h-2 rounded-full bg-sky animate-pulse"></span>
+        Inscripciones abiertas 2026
+      </div>
+      <h1 data-aos="fade-up" data-aos-delay="100" class="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.05] tracking-tight mb-8">
+        Aprendé inglés de forma <span class="text-sky italic font-display">divertida</span> y efectiva
+      </h1>
+      <p data-aos="fade-up" data-aos-delay="200" class="text-lg sm:text-xl text-white/80 mb-10 max-w-2xl leading-relaxed">
+        Clases dinámicas, profesores apasionados y una comunidad que te acompaña a crecer.
+      </p>
+      <div data-aos="fade-up" data-aos-delay="300" class="flex flex-col sm:flex-row gap-4">
+        <a href="#contact" class="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-sky text-navy rounded-full font-semibold hover:bg-white transition-all duration-300 shadow-2xl hover:shadow-sky/50 hover:-translate-y-0.5">
+          Quiero más información
+          <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+        </a>
+        <a href="#about" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 backdrop-blur-md border border-white/30 text-white rounded-full font-semibold hover:bg-white/20 transition-all duration-300">
+          Conocer más
+        </a>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="400" class="mt-16 flex items-center gap-8 text-white/70 text-sm flex-wrap">
+        <div class="flex items-center gap-2">
+          <div class="flex -space-x-2">
+            <div class="w-8 h-8 rounded-full bg-sky border-2 border-navy"></div>
+            <div class="w-8 h-8 rounded-full bg-softyellow border-2 border-navy"></div>
+            <div class="w-8 h-8 rounded-full bg-white border-2 border-navy"></div>
+          </div>
+          <span>+1.000 alumnos felices</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="flex text-softyellow">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+          </div>
+          <span>5.0 en reseñas</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 text-white/60 text-xs flex flex-col items-center gap-2 animate-bounce">
+    <span>Scroll</span>
+    <i data-lucide="chevron-down" class="w-4 h-4"></i>
+  </div>
+</section>
+
+<section id="about" class="py-24 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+      <div data-aos="fade-right">
+        <span class="text-sky font-semibold text-sm uppercase tracking-widest">Sobre Nosotros</span>
+        <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold mt-4 mb-8 leading-tight">
+          Aprender inglés debe sentirse <span class="text-sky italic">humano</span>.
+        </h2>
+        <p class="text-lg text-slate-600 leading-relaxed mb-6">
+          En <strong class="text-navy">West End</strong> creemos que aprender inglés debe sentirse emocionante, práctico y humano. Creamos un espacio donde los alumnos disfrutan aprender, ganan confianza y avanzan realmente en el idioma.
+        </p>
+        <p class="text-lg text-slate-600 leading-relaxed mb-10">
+          No enseñamos solo gramática: construimos puentes que abren oportunidades, conversaciones y futuros.
+        </p>
+        <div class="grid grid-cols-3 gap-6">
+          <div>
+            <div class="text-4xl font-bold text-navy">+15</div>
+            <div class="text-sm text-slate-500 mt-1">Años de experiencia</div>
+          </div>
+          <div>
+            <div class="text-4xl font-bold text-navy">1k+</div>
+            <div class="text-sm text-slate-500 mt-1">Alumnos formados</div>
+          </div>
+          <div>
+            <div class="text-4xl font-bold text-navy">5.0★</div>
+            <div class="text-sm text-slate-500 mt-1">Calificación</div>
+          </div>
+        </div>
+      </div>
+      <div data-aos="fade-left" class="relative">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+          <img src="assets/fca027317cec9f3a_english_teacher_classroom_interaction_index_1.jpeg" alt="Profesora interactuando con estudiantes" class="w-full h-[600px] object-cover" />
+        </div>
+        <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-6 max-w-xs hidden md:block">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-10 h-10 rounded-full bg-sky/20 flex items-center justify-center">
+              <i data-lucide="heart" class="w-5 h-5 text-sky"></i>
+            </div>
+            <div class="font-semibold">Comunidad cercana</div>
+          </div>
+          <p class="text-sm text-slate-500">Una segunda casa donde aprender se siente natural.</p>
+        </div>
+        <div class="absolute -top-6 -right-6 w-32 h-32 bg-softyellow rounded-full blur-3xl opacity-60 -z-10"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="benefits" class="py-24 lg:py-32 bg-slate-50">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-2xl mx-auto mb-20" data-aos="fade-up">
+      <span class="text-sky font-semibold text-sm uppercase tracking-widest">Por qué elegirnos</span>
+      <h2 class="font-display text-4xl sm:text-5xl font-bold mt-4 leading-tight">
+        Una experiencia que te transforma
+      </h2>
+      <p class="text-lg text-slate-600 mt-6">Todo lo que necesitás para aprender inglés con confianza, en un solo lugar.</p>
+    </div>
+    <div id="benefitsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<section id="testimonials" class="py-24 lg:py-32 bg-navy text-white relative overflow-hidden">
+  <div class="absolute top-0 right-0 w-96 h-96 bg-sky/10 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-0 left-0 w-96 h-96 bg-softyellow/5 rounded-full blur-3xl"></div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+    <div class="text-center max-w-2xl mx-auto mb-20" data-aos="fade-up">
+      <span class="text-sky font-semibold text-sm uppercase tracking-widest">Testimonios</span>
+      <h2 class="font-display text-4xl sm:text-5xl font-bold mt-4 leading-tight">
+        Historias que <span class="text-sky italic">inspiran</span>
+      </h2>
+      <div class="flex items-center justify-center gap-2 mt-6">
+        <div class="flex text-softyellow">
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+        </div>
+        <span class="text-white/80 font-semibold">5.0</span>
+        <span class="text-white/50">· Reseñas verificadas</span>
+      </div>
+    </div>
+    <div id="testimonialsGrid" class="grid md:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<section id="gallery" class="py-24 lg:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+      <span class="text-sky font-semibold text-sm uppercase tracking-widest">Galería</span>
+      <h2 class="font-display text-4xl sm:text-5xl font-bold mt-4 leading-tight">
+        Conocé nuestro <span class="text-sky italic">espacio</span>
+      </h2>
+      <p class="text-lg text-slate-600 mt-6">Un ambiente moderno y acogedor diseñado para que aprender sea un placer.</p>
+    </div>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
+      <div data-aos="fade-up" data-aos-delay="0" class="gallery-item col-span-2 row-span-2 group">
+        <img src="assets/58631780265765a5_hero_image_english_academy_website_index_0.jpeg" alt="Clase de inglés" />
+        <div class="gallery-overlay">
+          <span>Clases inmersivas</span>
+        </div>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="100" class="gallery-item group">
+        <img src="assets/fca027317cec9f3a_english_teacher_classroom_interaction_index_1.jpeg" alt="Profesora con alumnos" />
+        <div class="gallery-overlay"><span>Profesores apasionados</span></div>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="200" class="gallery-item group">
+        <img src="assets/ca70801551c09e9a_modern_english_academy_study_space_index_2.jpeg" alt="Espacio de estudio" />
+        <div class="gallery-overlay"><span>Espacios modernos</span></div>
+      </div>
+      <div data-aos="fade-up" data-aos-delay="300" class="gallery-item col-span-2 group">
+        <img src="assets/379c177e97c296dc_adolescent_students_language_academy_lounge_index_3.jpeg" alt="Estudiantes adolescentes" />
+        <div class="gallery-overlay"><span>Una segunda casa</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-24 lg:py-32 bg-gradient-to-br from-navy via-navy to-slate-900 text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-30">
+    <div class="absolute top-1/4 left-1/4 w-72 h-72 bg-sky/30 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-72 h-72 bg-softyellow/20 rounded-full blur-3xl"></div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 relative">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
+      <div data-aos="fade-right">
+        <h2 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+          Tu inglés puede <span class="text-sky italic">cambiar tu futuro</span>.
+        </h2>
+        <p class="text-lg text-white/70 mb-10 max-w-md">
+          Dejanos tus datos y un asesor te contactará para diseñar tu camino de aprendizaje ideal.
+        </p>
+        <div class="space-y-4">
+          <div class="flex items-center gap-4 text-white/80">
+            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center"><i data-lucide="map-pin" class="w-5 h-5 text-sky"></i></div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/50">Dirección</div>
+              <div class="font-medium">Carhue 1391, CABA</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 text-white/80">
+            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center"><i data-lucide="phone" class="w-5 h-5 text-sky"></i></div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/50">Teléfono</div>
+              <div class="font-medium">011 2871-4080</div>
+            </div>
+          </div>
+          <div class="flex items-center gap-4 text-white/80">
+            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center"><i data-lucide="clock" class="w-5 h-5 text-sky"></i></div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/50">Horario</div>
+              <div class="font-medium">Abierto hasta las 8 PM</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div data-aos="fade-left" class="bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-8 lg:p-10">
+        <form id="contactForm" class="space-y-5">
+          <div>
+            <label class="block text-sm font-medium mb-2 text-white/80">Nombre completo</label>
+            <input required name="name" type="text" placeholder="Tu nombre" class="w-full px-5 py-3.5 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-sky transition" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-2 text-white/80">Email</label>
+            <input required name="email" type="email" placeholder="tu@email.com" class="w-full px-5 py-3.5 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-sky transition" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-2 text-white/80">Teléfono</label>
+            <input name="phone" type="tel" placeholder="11 1234-5678" class="w-full px-5 py-3.5 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-sky transition" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium mb-2 text-white/80">Mensaje</label>
+            <textarea name="message" rows="3" placeholder="Contanos qué te interesa aprender" class="w-full px-5 py-3.5 bg-white/5 border border-white/10 rounded-xl text-white placeholder-white/40 focus:outline-none focus:border-sky transition resize-none"></textarea>
+          </div>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-8 py-4 bg-sky text-navy rounded-xl font-semibold hover:bg-white transition-all duration-300 shadow-lg hover:shadow-sky/50 hover:-translate-y-0.5">
+            Contactanos ahora
+            <i data-lucide="send" class="w-4 h-4"></i>
+          </button>
+          <div id="formStatus" class="hidden text-center text-sm py-3 rounded-lg"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-navy text-white border-t border-white/10">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-16">
+    <div class="grid md:grid-cols-4 gap-10 mb-12">
+      <div class="md:col-span-2">
+        <a href="#hero" class="flex items-center gap-2 text-white font-bold text-xl mb-4">
+          <span class="w-9 h-9 rounded-lg bg-sky flex items-center justify-center text-navy font-black">W</span>
+          <span>West End</span>
+        </a>
+        <p class="text-white/60 max-w-sm leading-relaxed">Aprendé inglés de verdad. Una academia premium, cercana y humana en el corazón de Buenos Aires.</p>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4">Contacto</h4>
+        <ul class="space-y-3 text-white/60 text-sm">
+          <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 mt-0.5 text-sky"></i> Carhue 1391, CABA</li>
+          <li class="flex items-start gap-2"><i data-lucide="phone" class="w-4 h-4 mt-0.5 text-sky"></i> 011 2871-4080</li>
+          <li class="flex items-start gap-2"><i data-lucide="clock" class="w-4 h-4 mt-0.5 text-sky"></i> Hasta 20:00 hs</li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-semibold mb-4">Seguinos</h4>
+        <div class="flex gap-3">
+          <a href="https://m.facebook.com" target="_blank" rel="noopener" class="w-10 h-10 rounded-full bg-white/5 hover:bg-sky hover:text-navy flex items-center justify-center transition"><i data-lucide="facebook" class="w-4 h-4"></i></a>
+          <a href="#" class="w-10 h-10 rounded-full bg-white/5 hover:bg-sky hover:text-navy flex items-center justify-center transition"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+          <a href="#" class="w-10 h-10 rounded-full bg-white/5 hover:bg-sky hover:text-navy flex items-center justify-center transition"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-white/50">
+      <p>© 2026 West End. Todos los derechos reservados.</p>
+      <p>Hecho con <span class="text-sky">♥</span> en Buenos Aires</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/541128714080?text=Hola%20West%20End,%20quiero%20información" target="_blank" rel="noopener" class="fixed bottom-6 right-6 z-40 group">
+  <div class="absolute inset-0 bg-green-500 rounded-full animate-ping opacity-30"></div>
+  <div class="relative w-14 h-14 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
+    <svg viewBox="0 0 24 24" class="w-7 h-7 fill-white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </div>
+</a>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
